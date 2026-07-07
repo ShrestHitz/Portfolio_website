@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-serif: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+
+  --color-background: #ffffff;
+  --color-foreground: rgb(10, 10, 10);
+  --color-muted: #737373;
+  --color-border: #e5e5e5;
+}
+
+:root {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+html.dark {
+  --color-background: #0a0a0a;
+  --color-foreground: rgb(250, 250, 250);
+  --color-muted: #a3a3a3;
+  --color-border: #262626;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-bottom: 8.25rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-foreground);
+  color: var(--color-background);
+}
