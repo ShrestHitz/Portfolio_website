@@ -4,15 +4,6 @@ import { SectionHeader } from './SectionHeader';
 const projects: ProjectCardData[] = [
   {
     id: '01',
-    title: 'Shelves',
-    description:
-      'A full-stack academic management platform that helps students organize assignments, track exams, and access curated study resources in one place, streamlining academic workflows and reducing the need for multiple tools. Features a normalized MySQL database (up to 3NF), scalable REST APIs, and seamless frontend-backend integration for efficient data management and reliable performance.',
-    tags: ['JAVA', 'SPRING BOOT', 'REACT', 'MYSQL', 'REST APIs', 'HTML/CSS'],
-    repoUrl: 'https://github.com/ShrestHitz',
-    previewImage: '/shelves-preview.png',
-  },
-  {
-    id: '02',
     title: 'UniVerse',
     description:
       'A full-stack college discovery platform that enables Indian engineering aspirants to search, compare, and explore colleges using placement statistics, rankings, reviews, and real JEE cutoff data across 15+ colleges, 50+ courses, and 3 entrance exams. Includes a 10-table relational database, side-by-side comparison of up to 3 colleges across 10 metrics, and advanced filtering, search, sorting, and pagination capabilities.',
@@ -26,6 +17,15 @@ const projects: ProjectCardData[] = [
     ],
     repoUrl: 'https://github.com/ShrestHitz',
     previewImage: '/universe-preview.png',
+},
+  {
+    id: '02',
+    title: 'Shelves',
+    description:
+      'A full-stack academic management platform that helps students organize assignments, track exams, and access curated study resources in one place, streamlining academic workflows and reducing the need for multiple tools. Features a normalized MySQL database (up to 3NF), scalable REST APIs, and seamless frontend-backend integration for efficient data management and reliable performance.',
+    tags: ['JAVA', 'SPRING BOOT', 'REACT', 'MYSQL', 'REST APIs', 'HTML/CSS'],
+    repoUrl: 'https://github.com/ShrestHitz',
+    previewImage: '/shelves-preview.png',
   },
 ];
 

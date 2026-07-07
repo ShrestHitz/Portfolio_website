@@ -9,10 +9,10 @@ const INTRO =
 type Pill = { slug: string; label: string };
 
 const languagePills: Pill[] = [
-  { slug: 'java', label: 'Java' },
-  { slug: 'python', label: 'Python' },
   { slug: 'go', label: 'Go' },
   { slug: 'javascript', label: 'JavaScript' },
+  { slug: 'Java', label: 'Java' },
+  { slug: 'python', label: 'Python' },
   { slug: 'typescript', label: 'TypeScript' },
   { slug: 'cplusplus', label: 'C++' },
   { slug: 'mysql', label: 'SQL' },

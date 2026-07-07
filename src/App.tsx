@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { About } from './components/About';
+import { Education } from './components/Education';
 import { Experience } from './components/Experience';
 import { FloatingDock } from './components/FloatingDock';
 import { Hero } from './components/Hero';
@@ -13,6 +14,7 @@ function App() {
         <Hero />
         <About />
         <Experience />
+        <Education />
         <Projects />
 
         <motion.footer

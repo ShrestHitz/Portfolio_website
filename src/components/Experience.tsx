@@ -15,7 +15,7 @@ const experiences: Array<{
 }> = [
   {
     company: 'RozgarPe',
-    role: 'Software Development Intern',
+    role: 'Software Engineer Intern',
     date: 'Jun 2026 – Present',
     location: 'Remote (Bengaluru, Karnataka)',
     impact: [
