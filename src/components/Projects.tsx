@@ -15,8 +15,11 @@ const projects: ProjectCardData[] = [
       'NEXTAUTH.JS',
       'TAILWIND CSS',
     ],
-    repoUrl: 'https://github.com/ShrestHitz',
+    repoUrl: 'https://github.com/ShrestHitz/UniVerse-College-discovery-platform',
+    liveUrl: 'https://uni-verse-college-discovery-platfor-orcin.vercel.app/',
     previewImage: '/universe-preview.png',
+    previewLabel: 'APP PREVIEW',
+    previewDeviceFrame: true,
 },
   {
     id: '02',
@@ -24,8 +27,10 @@ const projects: ProjectCardData[] = [
     description:
       'A full-stack academic management platform that helps students organize assignments, track exams, and access curated study resources in one place, streamlining academic workflows and reducing the need for multiple tools. Features a normalized MySQL database (up to 3NF), scalable REST APIs, and seamless frontend-backend integration for efficient data management and reliable performance.',
     tags: ['JAVA', 'SPRING BOOT', 'REACT', 'MYSQL', 'REST APIs', 'HTML/CSS'],
-    repoUrl: 'https://github.com/ShrestHitz',
+    repoUrl: 'https://github.com/ShrestHitz/Shelves',
     previewImage: '/shelves-preview.png',
+    previewLabel: 'PROJECT SCREENSHOT',
+    previewDeviceFrame: true,
   },
 ];
 

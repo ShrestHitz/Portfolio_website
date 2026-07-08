@@ -18,7 +18,7 @@ export function FloatingDockMobile() {
           className="pointer-events-none absolute inset-x-4 -top-px h-px rounded-full bg-linear-to-r from-transparent via-white/70 to-transparent dark:via-white/20"
           aria-hidden
         />
-        <div className="grid min-w-0 flex-1 grid-cols-4">
+        <div className="grid min-w-0 flex-1 grid-cols-5">
           {dockShortcuts.map(({ href, label, shortLabel }) => (
             <a
               key={href}
