@@ -19,9 +19,9 @@ const experiences: Array<{
     date: 'Jun 2026 – Present',
     location: 'Remote (Bengaluru, Karnataka)',
     impact: [
-      'Building Go backend services for a two-sided marketplace app, including dual-role auth for providers and employers.',
-      'Integrated Aadhaar/KYC verification and designed the placement/booking system linking providers to employer postings.',
-      'Implemented recurring payout flows for monthly salary disbursement and one-time finder fees.',
+      'Building the RozgarPe mobile application end-to-end, using Go (Gin) and PostgreSQL for the backend and Flutter for the frontend.',
+      "Worked on the company's core backend, optimizing authentication flows, designing database schemas, implementing role-based access control, and supporting 8+ provider specializations.",
+      'Delivered core marketplace features and enhancements to the main backend, contributing to the product development.',
     ],
     tech: [
       { slug: 'go', label: 'GO' },

@@ -2,17 +2,20 @@ import { motion } from 'framer-motion';
 import { Download, Globe, Link2 } from 'lucide-react';
 import { fadeUpItem, sectionViewport } from '../lib/motion';
 
+export type ProjectCategory = 'web' | 'mobile' | 'desktop';
+
 export type ProjectCardData = {
   id: string;
   title: string;
   description: string;
   tags: string[];
+  category: ProjectCategory;
   liveUrl?: string;
   downloadUrl?: string;
   repoUrl?: string;
   previewLabel?: string;
   previewImage?: string;
-  /** Renders a thick rounded “device” bezel when the mockup PNG has no frame baked in */
+  /** Renders a thick rounded "device" bezel when the mockup PNG has no frame baked in */
   previewDeviceFrame?: boolean;
 };
 
