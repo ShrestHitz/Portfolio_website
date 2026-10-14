@@ -9,34 +9,39 @@ const INTRO =
 type Pill = { slug: string; label: string };
 
 const languagePills: Pill[] = [
+  { slug: 'java', label: 'Java' },
+  { slug: 'python', label: 'Python' },
   { slug: 'go', label: 'Go' },
   { slug: 'javascript', label: 'JavaScript' },
-  { slug: 'Java', label: 'Java' },
-  { slug: 'python', label: 'Python' },
   { slug: 'typescript', label: 'TypeScript' },
   { slug: 'cplusplus', label: 'C++' },
   { slug: 'mysql', label: 'SQL' },
 ];
 
 const frameworkPills: Pill[] = [
-  { slug: 'html5', label: 'HTML' },
-  { slug: 'css', label: 'CSS' },
   { slug: 'react', label: 'React' },
   { slug: 'nextdotjs', label: 'Next.js' },
   { slug: 'nodedotjs', label: 'Node.js' },
   { slug: 'express', label: 'Express.js' },
+  { slug: 'springboot', label: 'Spring Boot' },
+  { slug: 'fastapi', label: 'FastAPI' },
 ];
 
 const databasePills: Pill[] = [
-  { slug: 'mysql', label: 'MySQL' },
   { slug: 'postgresql', label: 'PostgreSQL' },
-  { slug: 'prisma', label: 'Prisma' },
-  { slug: 'firebase', label: 'Firebase' },
+  { slug: 'postgis', label: 'PostGIS' },
+  { slug: 'mysql', label: 'MySQL' },
   { slug: 'mongodb', label: 'MongoDB' },
+  { slug: 'prisma', label: 'Prisma' },
   { slug: 'neon', label: 'NeonDB' },
-  { slug: 'git', label: 'Git' },
-  { slug: 'docker', label: 'Docker' },
+];
+
+const cloudPills: Pill[] = [
   { slug: 'amazonaws', label: 'AWS' },
+  { slug: 'postman', label: 'REST APIs' },
+  { slug: 'docker', label: 'Docker' },
+  { slug: 'git', label: 'Git' },
+  { slug: 'firebase', label: 'Firebase' },
 ];
 
 function PillItem({ slug, label }: Pill) {
@@ -109,10 +114,21 @@ export function About() {
 
           <motion.div variants={fadeUpItem}>
             <h3 className="mb-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400 dark:text-neutral-500">
-              Databases &amp; tools
+              Databases
             </h3>
             <ul className="flex flex-wrap gap-2">
               {databasePills.map((pill) => (
+                <PillItem key={pill.label} {...pill} />
+              ))}
+            </ul>
+          </motion.div>
+
+          <motion.div variants={fadeUpItem}>
+            <h3 className="mb-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-400 dark:text-neutral-500">
+              Cloud &amp; Technologies
+            </h3>
+            <ul className="flex flex-wrap gap-2">
+              {cloudPills.map((pill) => (
                 <PillItem key={pill.label} {...pill} />
               ))}
             </ul>

@@ -15,19 +15,21 @@ const experiences: Array<{
 }> = [
   {
     company: 'RozgarPe',
-    role: 'Software Engineer Intern',
-    date: 'Jun 2026 – Present',
+    role: 'Software Development Intern',
+    date: 'June 2026 – Present',
     location: 'Remote (Bengaluru, Karnataka)',
     impact: [
-      'Building the RozgarPe mobile application end-to-end, using Go (Gin) and PostgreSQL for the backend and Flutter for the frontend.',
+      'Building a two-sided marketplace – RozgarPe mobile application end-to-end, using Go (Gin) and PostgreSQL for the backend and Flutter for the frontend.',
       "Worked on the company's core backend, optimizing authentication flows, designing database schemas, implementing role-based access control, and supporting 8+ provider specializations.",
-      'Delivered core marketplace features and enhancements to the main backend, contributing to the product development.',
+      'Delivered core marketplace features and enhancements to the main backend, contributing to product development.',
+      'Implemented recurring salary payouts and one-time finder-fee workflows, considering business rules and dependencies across transaction flows.',
     ],
     tech: [
       { slug: 'go', label: 'GO' },
+      { slug: 'postgresql', label: 'POSTGRESQL' },
+      { slug: 'flutter', label: 'FLUTTER' },
       { slug: 'amazonaws', label: 'AWS' },
       { slug: 'docker', label: 'DOCKER' },
-      { slug: 'postgresql', label: 'POSTGRESQL' },
     ],
   },
 ];

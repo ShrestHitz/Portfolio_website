@@ -17,6 +17,8 @@ export type ProjectCardData = {
   previewImage?: string;
   /** Renders a thick rounded "device" bezel when the mockup PNG has no frame baked in */
   previewDeviceFrame?: boolean;
+  /** Optional custom className for preview image positioning/fit */
+  previewImageClassName?: string;
 };
 
 type ProjectCardProps = {
@@ -104,7 +106,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                 <img
                   src={project.previewImage}
                   alt={`${project.title} preview`}
-                  className="block h-full w-full object-cover object-center select-none"
+                  className={`block h-full w-full object-cover select-none ${project.previewImageClassName ?? 'object-center'}`}
                   loading="lazy"
                 />
               </div>
@@ -114,7 +116,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
               <img
                 src={project.previewImage}
                 alt={`${project.title} preview`}
-                className="h-full w-full object-cover object-center"
+                className={`h-full w-full object-cover ${project.previewImageClassName ?? 'object-center'}`}
                 loading="lazy"
               />
             </div>
