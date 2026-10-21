@@ -19,10 +19,10 @@ const experiences: Array<{
     date: 'June 2026 – Present',
     location: 'Remote (Bengaluru, Karnataka)',
     impact: [
-      'Building a two-sided marketplace – RozgarPe mobile application end-to-end, using Go (Gin) and PostgreSQL for the backend and Flutter for the frontend.',
-      "Worked on the company's core backend, optimizing authentication flows, designing database schemas, implementing role-based access control, and supporting 8+ provider specializations.",
-      'Delivered core marketplace features and enhancements to the main backend, contributing to product development.',
-      'Implemented recurring salary payouts and one-time finder-fee workflows, considering business rules and dependencies across transaction flows.',
+      'Building a two-sided marketplace using Go (Gin) and PostgreSQL for the backend and Flutter for the frontend.',
+      'Designed database schemas, optimized authentication flows, implemented role-based access control, and supported 8+ provider specializations.',
+      'Delivered backend enhancements and core marketplace features to support ongoing product development.',
+      'Implemented recurring salary payouts and one-time finder-fee workflows, accounting for business rules and transaction dependencies.',
     ],
     tech: [
       { slug: 'go', label: 'GO' },

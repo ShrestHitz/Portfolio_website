@@ -11,6 +11,7 @@ const education = [
     points: [
       'Focused on software development, data structures, algorithms, and system design.',
       'Actively building full-stack and backend projects alongside coursework.',
+      'Member of university Self Defence Club (Boxing) and State-Level Badminton Player.',
     ],
   },
 ];
