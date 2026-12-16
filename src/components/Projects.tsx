@@ -8,7 +8,7 @@ const projects: ProjectCardData[] = [
     id: '01',
     title: 'RozgarPe App',
     description:
-      'RozgarPe is a two-sided marketplace connecting employers with domestic service professionals for long-term hiring. Built the mobile application end-to-end, using Go (Gin) and PostgreSQL for the backend and Flutter for the frontend.',
+      'A two-sided mobile marketplace that connects employers with domestic service professionals for long-term hiring. The Flutter app integrates with Go (Gin) REST APIs and a PostgreSQL backend for hiring, transactions, and compensation workflows.',
     tags: ['GO', 'POSTGRESQL', 'FLUTTER', 'FIREBASE'],
     category: 'mobile',
     previewImage: '/rozgarpe-preview.png',
@@ -19,7 +19,7 @@ const projects: ProjectCardData[] = [
     id: '02',
     title: 'KAVACH',
     description:
-      "An AI-assisted audit and vigilance platform for India's ₹83,180 Cr MPLADS infrastructure scheme across 543 Lok Sabha constituencies. Features interactive Leaflet GIS risk heatmaps, XGBoost and Isolation Forest models with SHAP explainability to detect budget anomalies and project delays, and image forensics using 2D Fourier FFT analysis.",
+      'Built an AI-powered audit platform for MPLADS infrastructure spending, with REST APIs and interactive GIS heatmaps that show risk across 543 Lok Sabha constituencies. Used XGBoost for predictive modeling, Isolation Forest for anomaly detection, and SHAP to explain model outputs. Added FFT-based image forensics and geospatial clustering.',
     tags: [
       'REACT',
       'TYPESCRIPT',
@@ -40,7 +40,7 @@ const projects: ProjectCardData[] = [
     id: '03',
     title: 'CampusKart',
     description:
-      'A cross-platform hyper-local campus marketplace and flatmate finder enabling students to buy, sell, and rent academic essentials, electronics, bicycles, and off-campus housing. Features real-time WebSocket messaging with JWT authentication, secure S3 presigned uploads, SRM student email verification with cryptographically signed badges, 11-language localization, and containerized Go backend services on Render.',
+      'Built and deployed a campus marketplace and flatmate finder with Flutter, Go, and PostgreSQL. Implemented real-time WebSocket messaging, JWT authentication, student email verification, and direct uploads to S3-compatible storage via presigned URLs. Deployed the Dockerized backend on Render and added offline-first caching and support for 11 languages.',
     tags: [
       'FLUTTER',
       'DART',
@@ -59,7 +59,7 @@ const projects: ProjectCardData[] = [
     id: '04',
     title: 'Shelves',
     description:
-      'A full-stack academic management platform that helps students organize assignments, track exams, and access curated study resources in one place, streamlining academic workflows and reducing the need for multiple tools. Features a normalized MySQL database (up to 3NF), scalable REST APIs, and seamless frontend-backend integration for efficient data management and reliable performance.',
+      'Developed a full-stack academic dashboard for tracking assignments and exams and accessing study resources. Connected the React frontend to Java and Spring Boot REST APIs backed by a MySQL schema normalized to third normal form (3NF).',
     tags: ['JAVA', 'SPRING BOOT', 'REACT', 'MYSQL', 'REST APIs'],
     category: 'web',
     repoUrl: 'https://github.com/ShrestHitz/Shelves',
@@ -71,7 +71,7 @@ const projects: ProjectCardData[] = [
     id: '05',
     title: 'UniVerse',
     description:
-      'A full-stack college discovery platform that enables Indian engineering aspirants to search, compare, and explore colleges using placement statistics, rankings, reviews, and real JEE cutoff data across 15+ colleges, 50+ courses, and 3 entrance exams. Includes a 10-table relational database, side-by-side comparison of up to 3 colleges across 10 metrics, and advanced filtering, search, sorting, and pagination capabilities.',
+      'Built and deployed a college discovery platform covering 15+ colleges and 50+ courses. Students can search, filter, and compare colleges side by side using JEE cutoffs, placement statistics, and rankings. Designed a 10-table PostgreSQL schema with Prisma, implemented seven REST API routes, and integrated NextAuth.js authentication.',
     tags: [
       'NEXT.JS',
       'TYPESCRIPT',

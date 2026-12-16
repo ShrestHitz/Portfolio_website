@@ -15,14 +15,14 @@ const experiences: Array<{
 }> = [
   {
     company: 'RozgarPe',
-    role: 'Software Development Intern',
+    role: 'Backend Software Development Engineer Intern – Founding Engineering Team',
     date: 'June 2026 – Present',
     location: 'Remote (Bengaluru, Karnataka)',
     impact: [
-      'Building a two-sided marketplace using Go (Gin) and PostgreSQL for the backend and Flutter for the frontend.',
-      'Designed database schemas, optimized authentication flows, implemented role-based access control, and supported 8+ provider specializations.',
-      'Delivered backend enhancements and core marketplace features to support ongoing product development.',
-      'Implemented recurring salary payouts and one-time finder-fee workflows, accounting for business rules and transaction dependencies.',
+      'Helped build the backend for a two-sided domestic services marketplace from the ground up using Go (Gin) and PostgreSQL.',
+      'Designed REST APIs and relational data models that support marketplace operations across 8+ service categories.',
+      'Implemented role-based access control (RBAC) and business logic for hiring, marketplace transactions, recurring salary payouts, and one-time finder fees.',
+      'Partner with the founding team to turn evolving product requirements into backend features, owning their design, implementation, and integration with the Flutter app.',
     ],
     tech: [
       { slug: 'go', label: 'GO' },

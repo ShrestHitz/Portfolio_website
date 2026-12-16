@@ -7,6 +7,7 @@ const links = [
   { label: "Email", href: "mailto:shresthsudhanshu.11@gmail.com" },
   { label: "GitHub", href: "https://github.com/ShrestHitz" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/shresths04/" },
+  { label: "X", href: "https://x.com/HitzDotExe" },
 ] as const;
 
 export function Hero() {
