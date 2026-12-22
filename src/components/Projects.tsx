@@ -17,6 +17,25 @@ const projects: ProjectCardData[] = [
   },
   {
     id: '02',
+    title: 'CampusKart',
+    description:
+      'Built a Flutter marketplace where SRM students buy and sell secondhand goods, find flatmates, and compare nearby rentals. Implemented student email verification and role-based listing permissions in a Go backend with PostgreSQL. Integrated WebSockets for real-time chat between users and listing owners.',
+    tags: [
+      'FLUTTER',
+      'DART',
+      'GO',
+      'POSTGRESQL',
+      'WEBSOCKETS',
+      'DOCKER',
+    ],
+    category: 'mobile',
+    repoUrl: 'https://github.com/ShrestHitz/CampusKart',
+    previewImage: '/campuskart-preview.png',
+    previewLabel: 'APP PREVIEW',
+    previewDeviceFrame: true,
+  },
+  {
+    id: '03',
     title: 'KAVACH',
     description:
       'Built an AI-powered audit platform for MPLADS infrastructure spending, with REST APIs and interactive GIS heatmaps that show risk across 543 Lok Sabha constituencies. Used XGBoost for predictive modeling, Isolation Forest for anomaly detection, and SHAP to explain model outputs. Added FFT-based image forensics and geospatial clustering.',
@@ -37,25 +56,6 @@ const projects: ProjectCardData[] = [
     previewImageClassName: 'object-left',
   },
   {
-    id: '03',
-    title: 'CampusKart',
-    description:
-      'Built and deployed a campus marketplace and flatmate finder with Flutter, Go, and PostgreSQL. Implemented real-time WebSocket messaging, JWT authentication, student email verification, and direct uploads to S3-compatible storage via presigned URLs. Deployed the Dockerized backend on Render and added offline-first caching and support for 11 languages.',
-    tags: [
-      'FLUTTER',
-      'DART',
-      'GO',
-      'POSTGRESQL',
-      'WEBSOCKETS',
-      'DOCKER',
-    ],
-    category: 'mobile',
-    repoUrl: 'https://github.com/ShrestHitz/CampusKart',
-    previewImage: '/campuskart-preview.png',
-    previewLabel: 'APP PREVIEW',
-    previewDeviceFrame: true,
-  },
-  {
     id: '04',
     title: 'Shelves',
     description:
@@ -71,18 +71,19 @@ const projects: ProjectCardData[] = [
     id: '05',
     title: 'UniVerse',
     description:
-      'Built and deployed a college discovery platform covering 15+ colleges and 50+ courses. Students can search, filter, and compare colleges side by side using JEE cutoffs, placement statistics, and rankings. Designed a 10-table PostgreSQL schema with Prisma, implemented seven REST API routes, and integrated NextAuth.js authentication.',
+      'Built a college discovery platform covering 237 B.Tech programmes across 22 IITs, NITs, and IIITs. Developed a matching algorithm that compares JEE ranks against 3,370 historical cutoffs by exam and seat category. Students can compare closing ranks and estimated four-year costs for up to three institutes side by side.',
     tags: [
-      'NEXT.JS',
+      'REACT',
       'TYPESCRIPT',
+      'EXPRESS.JS',
       'PRISMA',
       'POSTGRESQL',
-      'NEXTAUTH',
     ],
     category: 'web',
     repoUrl: 'https://github.com/ShrestHitz/UniVerse-College-discovery-platform',
     liveUrl: 'https://uni-verse-college-discovery-platfor-orcin.vercel.app/',
     previewImage: '/universe-preview.png',
+    previewAspectRatio: '1857 / 907',
     previewLabel: 'APP PREVIEW',
     previewDeviceFrame: true,
   },

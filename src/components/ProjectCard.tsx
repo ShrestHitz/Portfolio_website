@@ -15,6 +15,7 @@ export type ProjectCardData = {
   repoUrl?: string;
   previewLabel?: string;
   previewImage?: string;
+  previewAspectRatio?: string;
   /** Renders a thick rounded "device" bezel when the mockup PNG has no frame baked in */
   previewDeviceFrame?: boolean;
   /** Optional custom className for preview image positioning/fit */
@@ -102,7 +103,10 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
         {project.previewImage ? (
           project.previewDeviceFrame ? (
             <div className="isolate w-full overflow-hidden rounded-[0.95rem] bg-[#8e8f8f] p-0.5 shadow-[inset_0_0_0_1px_rgba(0,0,0,0.07),0_6px_22px_rgba(0,0,0,0.16)] md:rounded-[1.05rem] md:p-[3px] dark:shadow-[inset_0_0_0_1px_rgba(255,255,255,0.08),0_10px_34px_rgba(0,0,0,0.45)]">
-              <div className="aspect-video w-full min-h-0 overflow-hidden rounded-[calc(0.95rem-2px)] md:rounded-[calc(1.05rem-3px)]">
+              <div
+                className="aspect-video w-full min-h-0 overflow-hidden rounded-[calc(0.95rem-2px)] md:rounded-[calc(1.05rem-3px)]"
+                style={{ aspectRatio: project.previewAspectRatio }}
+              >
                 <img
                   src={project.previewImage}
                   alt={`${project.title} preview`}
@@ -112,7 +116,10 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
               </div>
             </div>
           ) : (
-            <div className="aspect-video w-full overflow-hidden">
+            <div
+              className="aspect-video w-full overflow-hidden"
+              style={{ aspectRatio: project.previewAspectRatio }}
+            >
               <img
                 src={project.previewImage}
                 alt={`${project.title} preview`}
